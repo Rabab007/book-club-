@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>قوائم القراءة - نادي القراءة</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+          <div class="header-logo">
+    <a href="dashboard.html">   <!-- الصفحة اللي تبين تروحين لها -->
+        <img src="logo.png" alt="logo">
+    </a>
+    <span class="logo-text">رفّـي</span>
+</div>
+
+            <a href="dashboard.html" class="navbar-brand">  </a>
+            <ul class="navbar-links">
+                <li><a href="dashboard.html">الصفحة الرئيسية</a></li>
+                <li><a href="groups.html">مجموعاتي</a></li>
+                <li><a href="books.html">الكتب</a></li>
+                <li><a href="reading-lists.html">قائمتي</a></li>
+                <li><a href="activity.html">النشاط</a></li>
+                <li><a href="profile.html">حسابي</a></li>
+                <li><a href="#" id="logout-btn" class="logout-btn">تسجيل الخروج</a></li>
+                <button id="theme-toggle" class="theme-toggle" aria-label="تبديل الثيم">
+    <img src="mode.png" alt="toggle">
+</button>
+
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1 style="margin-bottom: 2rem;">قوائم القراءة الخاصة بي </h1>
+
+        <div class="grid grid-2">
+            <div class="card">
+                <h2 class="card-header">أريد قراءتها</h2>
+                <div id="want-to-read-list">
+                    <div class="loading">
+                        <div class="spinner"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2 class="card-header">أقرأ الآن</h2>
+                <div id="reading-now-list">
+                    <div class="loading">
+                        <div class="spinner"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2 class="card-header">انتهيت منها</h2>
+                <div id="finished-list">
+                    <div class="loading">
+                        <div class="spinner"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2 class="card-header">أحببتها</h2>
+                <div id="liked-list">
+                    <div class="loading">
+                        <div class="spinner"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المجموعة - نادي القراءة</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+           <div class="header-logo">
+    <a href="dashboard.html">   <!-- الصفحة اللي تبين تروحين لها -->
+        <img src="logo.png" alt="logo">
+    </a>
+    <span class="logo-text">رفّـي</span>
+</div>
+
+            <a href="dashboard.html" class="navbar-brand">  </a>
+            <ul class="navbar-links">
+                <li><a href="dashboard.html">الصفحة الرئيسية</a></li>
+                <li><a href="groups.html">مجموعاتي</a></li>
+                <li><a href="books.html">الكتب</a></li>
+                <li><a href="reading-lists.html">قائمتي</a></li>
+                <li><a href="activity.html">النشاط</a></li>
+                <li><a href="profile.html">حسابي</a></li>
+                <li><a href="#" id="logout-btn" class="logout-btn">تسجيل الخروج</a></li>
+                <button id="theme-toggle" class="theme-toggle" aria-label="تبديل الثيم">
+    <img src="mode.png" alt="toggle">
+</button>
+
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div id="error-container"></div>
+        <div id="success-container"></div>
+        
+        <div id="group-header" class="card">
+            <div class="loading">
+                <div class="spinner"></div>
+            </div>
+        </div>
+
+        <div class="grid grid-2">
+            <div class="card">
+                <h2 class="card-header">الأعضاء</h2>
+                <div id="members-list">
+                    <div class="loading">
+                        <div class="spinner"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2 class="card-header">إنشاء منشور</h2>
+                <form id="create-post-form">
+                    <div class="form-group">
+                        <label for="content">ماذا تريد أن تشارك؟</label>
+                        <textarea id="content" name="content" rows="4" required placeholder="اكتب منشورك هنا..."></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="book_id">ربط بكتاب (اختياري)</label>
+                        <select id="book_id" name="book_id">
+                            <option value="">لا يوجد كتاب</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary">نشر</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="card" style="margin-top: 2rem;">
+            <h2 class="card-header">المنشورات</h2>
+            <div id="posts-list">
+                <div class="loading">
+                    <div class="spinner"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

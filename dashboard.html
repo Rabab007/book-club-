@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة التحكم - نادي القراءة</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+             <div class="header-logo">
+    <img src="logo.png" alt="logo">
+    <span class="logo-text">رفّـي</span>
+</div>
+            <a href="dashboard.html" class="navbar-brand">  </a>
+            <ul class="navbar-links">
+                <li><a href="dashboard.html">الصفحة الرئيسية</a></li>
+                <li><a href="groups.html">مجموعاتي</a></li>
+                <li><a href="books.html">الكتب</a></li>
+                <li><a href="reading-lists.html">قائمتي</a></li>
+                <li><a href="activity.html">النشاط</a></li>
+                <li><a href="profile.html">حسابي</a></li>
+                <li><a href="#" id="logout-btn" class="logout-btn">تسجيل الخروج</a></li>
+                <button id="theme-toggle" class="theme-toggle" aria-label="تبديل الثيم">
+    <img src="mode.png" alt="toggle">
+</button>
+
+            </ul>
+     
+
+
+    </nav>
+<img src="catlay.png" class="floating-img">
+
+    </div>
+    <div class="container">
+        <div id="error-container"></div>
+        <div id="success-container"></div>
+        
+        <h1 style="margin-bottom: 2rem;">مرحباً، <span id="user-name"></span>!</h1>
+
+        <div class="grid grid-2">
+            <div class="card">
+                <h2 class="card-header">ملخص القراءة</h2>
+                <div id="reading-summary">
+                    <div class="loading">
+                        <div class="spinner"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2 class="card-header">إجراءات سريعة</h2>
+                <div style="display: flex; flex-direction: column; gap: 1rem;">
+                    <a href="create-group.html" class="btn btn-primary">إنشاء مجموعة جديدة</a>
+                    <div style="display: flex; gap: 0.5rem;">
+                        <input type="text" id="join-code-input" placeholder="أدخل رمز الانضمام" style="flex: 1; padding: 0.75rem; border: 2px solid var(--border-color); border-radius: 12px; background: var(--input-bg); color: var(--text);">
+                        <button class="btn btn-secondary" id="join-group-btn">انضم</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" style="margin-top: 2rem;">
+            <h2 class="card-header">مجموعاتي</h2>
+            <div id="groups-list">
+                <div class="loading">
+                    <div class="spinner"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+   
+   
+</body>
+</html>
